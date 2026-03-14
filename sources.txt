@@ -1,0 +1,6 @@
+C:\Users\Administrator\Downloads\CodeAlpha_DataRedundancy\CodeAlpha_DataRedundancy\src\com\codealpha\redundancy\DataRedundancyApp.java
+C:\Users\Administrator\Downloads\CodeAlpha_DataRedundancy\CodeAlpha_DataRedundancy\src\com\codealpha\redundancy\model\DataRecord.java
+C:\Users\Administrator\Downloads\CodeAlpha_DataRedundancy\CodeAlpha_DataRedundancy\src\com\codealpha\redundancy\service\DatabaseService.java
+C:\Users\Administrator\Downloads\CodeAlpha_DataRedundancy\CodeAlpha_DataRedundancy\src\com\codealpha\redundancy\service\RedundancyService.java
+C:\Users\Administrator\Downloads\CodeAlpha_DataRedundancy\CodeAlpha_DataRedundancy\src\com\codealpha\redundancy\service\ValidationService.java
+C:\Users\Administrator\Downloads\CodeAlpha_DataRedundancy\CodeAlpha_DataRedundancy\src\com\codealpha\redundancy\ui\ConsoleUI.java
